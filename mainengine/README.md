@@ -1,6 +1,6 @@
 # Repásalo · Motor de aprendizaje
 
-Una app con dos rutas para practicar PAA y EXANI-II. Conserva la interfaz móvil del primer prototipo. El [documento técnico](ARQUITECTURA.md) explica el código, los datos y las pruebas.
+Una app con dos rutas para practicar PAA y EXANI-II. Conserva la interfaz móvil del primer prototipo.
 
 ## Abrir la app
 
